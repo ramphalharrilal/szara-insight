@@ -1,0 +1,3 @@
+# SZARA Insight security integration
+
+Run the Python 3.10+ auditor locally: `python audit.py --demo --output reports/demo` or `python audit.py https://your-authorized-site.example --authorized --output reports/client`. Open the HTML viewer or import report.json into a blank Insight audit. Only review and unassessed observations enter the findings register. Observed controls are not counted as issues. Fictional data remains labeled and cannot be imported into an existing report. The website is static; no server-side scanning or client data upload. Browser integration and live deployment are not yet verified.
